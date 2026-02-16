@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Explorer</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex flex-col items-center p-8">
+
+  <h1 class="text-3xl font-bold mb-6">🚀 GitHub Explorer</h1>
+
+  <form id="search-form" class="flex gap-2 mb-6">
+    <input 
+      type="text"
+      id="username-input"
+      placeholder="Entrez un username GitHub"
+      class="px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+      required
+    />
+    <button 
+      type="submit"
+      class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700"
+    >
+      Rechercher
+    </button>
+  </form>
+
+  <!-- Recherches récentes -->
+  <div class="mb-6 w-full max-w-md">
+    <h2 class="font-semibold mb-2">Recherches récentes</h2>
+    <ul id="recent-searches" class="flex flex-wrap gap-2"></ul>
+  </div>
+
+  <!-- Résultat -->
+  <div id="app-container" class="w-full max-w-md"></div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
+
